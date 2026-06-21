@@ -1,0 +1,62 @@
+[
+  {
+    "id": "basic",
+    "name": "Basic",
+    "baseCost": 75,
+    "range": 130,
+    "damage": 20,
+    "fireRate": 1.2,
+    "projectileSpeed": 320,
+    "radius": 18,
+    "color": { "r": 60, "g": 160, "b": 220 },
+    "upgrades": [
+      { "damage": 15, "range": 20, "fireRate": 0.3, "projectileSpeed": 50, "cost": 60 },
+      { "damage": 25, "range": 30, "fireRate": 0.5, "projectileSpeed": 80, "cost": 120 }
+    ]
+  },
+  {
+    "id": "sniper",
+    "name": "Sniper",
+    "baseCost": 150,
+    "range": 300,
+    "damage": 80,
+    "fireRate": 0.4,
+    "projectileSpeed": 600,
+    "radius": 18,
+    "color": { "r": 180, "g": 60, "b": 60 },
+    "upgrades": [
+      { "damage": 60, "range": 60, "fireRate": 0.1, "projectileSpeed": 100, "cost": 120 },
+      { "damage": 120, "range": 80, "fireRate": 0.2, "projectileSpeed": 200, "cost": 240 }
+    ]
+  },
+  {
+    "id": "rapid",
+    "name": "Rapid",
+    "baseCost": 120,
+    "range": 100,
+    "damage": 10,
+    "fireRate": 4.0,
+    "projectileSpeed": 280,
+    "radius": 18,
+    "color": { "r": 80, "g": 200, "b": 80 },
+    "upgrades": [
+      { "damage": 5, "range": 15, "fireRate": 1.5, "projectileSpeed": 50, "cost": 100 },
+      { "damage": 10, "range": 20, "fireRate": 2.5, "projectileSpeed": 80, "cost": 200 }
+    ]
+  },
+  {
+    "id": "slow",
+    "name": "Slow",
+    "baseCost": 100,
+    "range": 120,
+    "damage": 8,
+    "fireRate": 0.8,
+    "projectileSpeed": 200,
+    "radius": 18,
+    "color": { "r": 160, "g": 80, "b": 200 },
+    "upgrades": [
+      { "damage": 5, "range": 20, "fireRate": 0.2, "projectileSpeed": 30, "cost": 80 },
+      { "damage": 10, "range": 30, "fireRate": 0.4, "projectileSpeed": 60, "cost": 160 }
+    ]
+  }
+]

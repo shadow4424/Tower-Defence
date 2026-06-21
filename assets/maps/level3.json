@@ -1,0 +1,44 @@
+{
+  "tileSize": 64,
+  "grid": [
+    "S##################.",
+    "..................#.",
+    ".##################.",
+    ".#..................",
+    ".##################.",
+    "..................#.",
+    ".##################.",
+    ".#..................",
+    ".##################G"
+  ],
+  "waypoints": [
+    [0, 0], [18, 0], [18, 2], [1, 2], [1, 4], [18, 4], [18, 6], [1, 6], [1, 8], [19, 8]
+  ],
+  "waves": [
+    { "interWaveDelay": 6, "entries": [
+      { "enemyType": "basic", "count": 10, "interval": 0.9 },
+      { "enemyType": "fast",  "count": 5,  "interval": 0.7, "startDelay": 4.0 }
+    ]},
+    { "interWaveDelay": 6, "entries": [
+      { "enemyType": "fast",  "count": 14, "interval": 0.55 },
+      { "enemyType": "tank",  "count": 4,  "interval": 2.0, "startDelay": 5.0 }
+    ]},
+    { "interWaveDelay": 6, "entries": [
+      { "enemyType": "basic", "count": 18, "interval": 0.55 },
+      { "enemyType": "tank",  "count": 6,  "interval": 1.6, "startDelay": 4.0 }
+    ]},
+    { "interWaveDelay": 6, "entries": [
+      { "enemyType": "fast",  "count": 22, "interval": 0.4 },
+      { "enemyType": "tank",  "count": 5,  "interval": 1.5, "startDelay": 5.0 }
+    ]},
+    { "interWaveDelay": 7, "entries": [
+      { "enemyType": "basic", "count": 20, "interval": 0.45 },
+      { "enemyType": "tank",  "count": 8,  "interval": 1.2, "startDelay": 5.0 }
+    ]},
+    { "interWaveDelay": 0, "entries": [
+      { "enemyType": "fast",  "count": 28, "interval": 0.28 },
+      { "enemyType": "tank",  "count": 10, "interval": 1.0,  "startDelay": 6.0 },
+      { "enemyType": "titan", "count": 1,  "interval": 1.0,  "startDelay": 20.0 }
+    ]}
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "tileSize": 64,
+  "grid": [
+    "....................",
+    "S##################.",
+    "..................#.",
+    "..................#.",
+    ".##################.",
+    ".#..................",
+    ".#..................",
+    ".##################G",
+    "...................."
+  ],
+  "waypoints": [
+    [0, 1], [18, 1], [18, 4], [1, 4], [1, 7], [19, 7]
+  ],
+  "waves": [
+    { "interWaveDelay": 6, "entries": [
+      { "enemyType": "basic", "count": 6, "interval": 1.3 }
+    ]},
+    { "interWaveDelay": 6, "entries": [
+      { "enemyType": "basic", "count": 8, "interval": 1.1 },
+      { "enemyType": "fast",  "count": 4, "interval": 0.9, "startDelay": 4.0 }
+    ]},
+    { "interWaveDelay": 6, "entries": [
+      { "enemyType": "fast",  "count": 8, "interval": 0.7 },
+      { "enemyType": "tank",  "count": 2, "interval": 3.0, "startDelay": 5.0 }
+    ]},
+    { "interWaveDelay": 7, "entries": [
+      { "enemyType": "basic", "count": 12, "interval": 0.8 },
+      { "enemyType": "tank",  "count": 3,  "interval": 2.5, "startDelay": 6.0 }
+    ]},
+    { "interWaveDelay": 0, "entries": [
+      { "enemyType": "fast",   "count": 14, "interval": 0.5 },
+      { "enemyType": "tank",   "count": 4,  "interval": 2.0, "startDelay": 4.0 },
+      { "enemyType": "juggernaut", "count": 1, "interval": 1.0, "startDelay": 14.0 }
+    ]}
+  ]
+}
