@@ -47,23 +47,6 @@ The codebase is split into two layers:
 
 This separation keeps all gameplay rules unit-testable without a graphics context.
 
-### Engineering highlights (interview talking points)
-- **Logic/presentation split** — the entire rule set lives in a raylib-free static
-  library, so 48 tests run headless with zero graphics dependencies.
-- **Data-driven design** — towers, enemies, waves, and maps are all JSON; balancing
-  is a content change, not a code change.
-- **Immediate-mode UI toolkit** (`Widgets.hpp`) — reusable button/toggle/slider/
-  selector primitives compose every menu screen.
-- **Screen state machine** (`Menu`) drives Main → Level Select → Leaderboard →
-  Settings → Accessibility.
-- **Theme system** (`Theme::fromSettings`) centralises every colour + accessibility
-  flag; the renderer and widgets resolve all visuals through it.
-- **Accessibility as a first-class concern** — colour-blind-safe palettes plus
-  redundant (shape/letter) encoding, following WCAG guidance not to rely on colour.
-- **Telemetry** — per-run `GameStats` aggregation surfaced on the end screen.
-- **RAII** resource ownership, `std::optional`/exceptions for fallible loads,
-  `std::filesystem` for save paths, smart pointers for lifetime.
-
 ## Prerequisites
 
 - [MSYS2](https://www.msys2.org/) with UCRT64 toolchain  
@@ -138,17 +121,8 @@ C++ Game/
 
 ## Technology
 
-- **C++20** — concepts, `std::optional`, `std::filesystem`, smart pointers, STL
-- **CMake 3.20+** — FetchContent, CTest, Ninja
-- **raylib 5.0** — window, 2D drawing, input, audio
-- **nlohmann/json 3.11** — map and config loading
-- **GoogleTest 1.14** — unit tests for all pure-logic modules
-
-## CV Description
-
-> Developed a modular C++ 2D tower defence game using C++20, CMake, raylib, and GoogleTest.
-> Implemented a game loop, enemy wave system with difficulty scaling, tower targeting strategies,
-> projectile collision, upgrades, JSON-driven map and config loading, and save/load persistence.
-> Architecture separates gameplay logic from rendering into a raylib-free static library backed
-> by 48 unit tests. Added difficulty modes, a leaderboard, persisted settings, and a
-> first-class accessibility suite (colour-blind-safe palettes, high contrast, UI scaling).
+- **C++20**
+- **CMake 3.20+**
+- **raylib 5.0**
+- **nlohmann/json 3.11**
+- **GoogleTest 1.14**
